@@ -1,108 +1,88 @@
-# Argent Zero
+# Ø Argent Zero
 
 > **Money is not an end. It is a means.**
 
-**Argent Zero** is the founding philosophy behind **Montpellier ECU (MTP)**.
+Argent Zero is an open philosophy about the role of money in society.
 
-It does not reject money, entrepreneurship, investment, or success. It simply restores money to its proper role: a tool for exchange, creation, transmission, solidarity, and human progress.
+It does not promote a currency.  
+It does not promote a company.  
+It does not promote speculation.
 
----
+Its purpose is simple:
 
-## Why Argent Zero exists
-
-Money was created to facilitate exchange. Over time, it became a goal in itself.
-
-Argent Zero proposes a return to first principles:
-
-- money should serve people;
-- value should circulate;
-- useful work should be recognized;
-- abandoned objects, forgotten skills, fragile projects, and people rebuilding their lives deserve a second chance;
-- technology must remain a means, never the final purpose.
+**To place money back where it belongs: as a tool serving people, not as a goal in itself.**
 
 ---
 
-## The seven principles
+## Why?
 
-1. **Money is a means, never an end.**
-2. **A person's value is not measured by wealth.**
-3. **Everything deserves a second chance.**
-4. **Value grows when it circulates and becomes useful.**
-5. **Work means building before earning.**
-6. **A real community matters more than speculation without utility.**
-7. **Success is also measured by what we transmit to others.**
+Money was invented to facilitate exchange.
 
----
+Over time, it gradually became an objective of its own.
 
-## The relationship with Montpellier ECU
+Argent Zero proposes another perspective.
 
-**Montpellier ECU (MTP)** is the first practical expression of Argent Zero.
+A society creates value through people, knowledge, work, creativity and cooperation.
 
-MTP is a community digital currency built on Base and designed to support:
-
-- peer-to-peer exchange;
-- local and international payments;
-- donations;
-- services and skills;
-- reuse and second-life marketplaces;
-- community and merchant tools;
-- future mobile, wallet, desktop, and charity applications.
-
-### Official MTP references
-
-- **Website:** https://mtp-coin.netlify.app/
-- **Main repository:** https://github.com/jedi566666/MontpellierECU
-- **Listing kit:** https://github.com/jedi566666/mtp-listing-kit
-- **Telegram:** https://t.me/MTPOCCITANIE
-- **X:** https://x.com/JEDI566666
-- **Network:** Base
-- **Contract:** `0x50626097a780881d3dFf1Ff97579e6dAF965366B`
+Money should simply make that value circulate.
 
 ---
 
-## Repository contents
+## The Seven Principles
+
+1. Money is a means, never an end.
+2. Every person creates value.
+3. Wealth grows when it circulates.
+4. Repair before replacing.
+5. Build before you speculate.
+6. Communities create stronger economies.
+7. Leave more value than you consume.
+
+---
+
+## First implementation
+
+The first project inspired by this philosophy is:
+
+### Montpellier ECU (MTP)
+
+A digital currency built on Base.
+
+Its objective is not simply to create another token.
+
+Its objective is to experiment with a different way of thinking about value.
+
+---
+
+## Ecosystem
 
 ```text
-argent-zero/
-├── README.md
-├── MANIFESTO.md
-├── PRINCIPLES.md
-├── WHY.md
-├── FAQ.md
-├── MTP.md
-├── ROADMAP.md
-├── CONTRIBUTING.md
-├── CODE_OF_CONDUCT.md
-├── LICENSE
-├── index.html
-├── docs/
-│   ├── philosophy.md
-│   ├── economy.md
-│   ├── community.md
-│   └── vision.md
-└── .github/
-    ├── FUNDING.yml
-    └── ISSUE_TEMPLATE.md
+Ø Argent Zero
+      ↓
+Montpellier ECU (MTP)
+      ↓
+MTP Ecosystem
 ```
-
----
-
-## Core statement
-
-> **The true measure of wealth is not only what we own, but the value we create for others.**
 
 ---
 
 ## Status
 
-Argent Zero is an active philosophical and documentation project within the MTP ecosystem.
+Argent Zero is an open and evolving philosophy.
 
-Some related products are planned or under development. They must not be presented as completed until publicly released.
+Everyone is free to discuss, improve and challenge its ideas.
+
+---
+
+## Official links
+
+- Montpellier ECU website: https://mtp-coin.netlify.app/
+- Montpellier ECU GitHub: https://github.com/jedi566666/MontpellierECU
+- Telegram: https://t.me/MTPOCCITANIE
+- X: https://x.com/JEDI566666
 
 ---
 
 ## License
 
-The philosophy, manifesto, and editorial content are shared under **Creative Commons Attribution-ShareAlike 4.0 International**.
-
-Code is provided under the **MIT License** where applicable.
+Creative Commons Attribution 4.0 International.

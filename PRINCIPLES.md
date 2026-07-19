@@ -1,29 +1,93 @@
-# The Seven Principles of Argent Zero
+# Ø Principles
 
-## 1. Money is a means, never an end
+Argent Zero is built upon seven fundamental principles.
 
-Money exists to facilitate action, exchange, and cooperation.
+These principles are not rules.
 
-## 2. Human value is not financial value
+They are guiding ideas intended to inspire reflection and action.
 
-A person's dignity, talent, history, and potential cannot be reduced to income or assets.
+---
 
-## 3. Everything deserves a second chance
+## 1. Money is a means, never an end.
 
-Objects, skills, projects, and people can recover usefulness, confidence, and value.
+Money exists to facilitate exchange.
 
-## 4. Value should circulate
+It should help people create, build and cooperate.
 
-Wealth becomes meaningful when it creates opportunities, services, knowledge, or support.
+When money becomes the ultimate objective, it loses its original purpose.
 
-## 5. Build before earning
+---
 
-Work gains meaning when it produces something useful, durable, or transferable.
+## 2. Every person creates value.
 
-## 6. Community before empty speculation
+Value is not limited to financial profit.
 
-A resilient network of real users and contributors matters more than price movement without utility.
+Teaching. Repairing. Creating. Helping. Learning. Caring.
 
-## 7. Success includes transmission
+Every individual has something meaningful to contribute.
 
-Success is also measured by what we leave, teach, share, and make possible for others.
+---
+
+## 3. Wealth grows when it circulates.
+
+An economy becomes stronger when value moves between people.
+
+Sharing knowledge. Supporting local initiatives. Building communities.
+
+Circulation creates opportunity.
+
+---
+
+## 4. Repair before replacing.
+
+The easiest solution is not always the best one.
+
+Repairing objects. Improving ideas. Giving second chances.
+
+Sustainability begins with extending value.
+
+---
+
+## 5. Build before you speculate.
+
+Long-term value is created through work, creativity and cooperation.
+
+Speculation may create wealth.
+
+Creation builds societies.
+
+---
+
+## 6. Communities create stronger economies.
+
+No individual succeeds entirely alone.
+
+Trust. Cooperation. Mutual support. Shared knowledge.
+
+Communities multiply value far beyond what individuals can achieve separately.
+
+---
+
+## 7. Leave more value than you consume.
+
+The ultimate measure of success is not accumulation.
+
+It is contribution.
+
+Leave better knowledge. Better tools. Better opportunities. Better communities.
+
+The world should be richer because you were part of it.
+
+---
+
+## Conclusion
+
+Argent Zero does not ask people to reject money.
+
+It invites people to redefine its place.
+
+Money should remain a tool.
+
+People should remain the purpose.
+
+Ø

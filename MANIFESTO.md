@@ -1,63 +1,136 @@
-# Argent Zero Manifesto
+# Ø Manifesto
 
-## Preamble
+> Money is not an end.  
+> It is a means.
 
-Money was created to facilitate exchange.
+---
 
-Over time, it became, for many people and institutions, a goal in itself.
+## A different way to think about value
 
-Argent Zero begins with a simple conviction:
+Money was created to simplify exchange.
 
-> **Money is not an end. It is a means.**
+It allowed people to trade goods, services and knowledge without unnecessary barriers.
+
+Over time, something changed.
+
+The tool gradually became the objective.
+
+Success began to be measured by accumulation rather than contribution.
+
+Value became confused with price.
+
+Argent Zero begins with a simple question:
+
+**What if money returned to its original purpose?**
+
+---
 
 ## Our conviction
 
-Real wealth does not exist only in what we own.
+Every person creates value.
 
-It also exists in what we create, repair, share, teach, transmit, and make possible for others.
+A teacher creates value.
 
-A tool can recover its usefulness.
+A developer creates value.
 
-A forgotten skill can recover its place.
+An artist creates value.
 
-A fragile project can grow.
+A parent creates value.
 
-A person rebuilding their life can create value again.
+A volunteer creates value.
 
-## Our position
+A neighbour helping another creates value.
 
-Argent Zero does not reject ambition.
+Not everything that matters has a market price.
 
-It does not reject profit.
+Not everything that has a market price truly matters.
 
-It does not reject investment, entrepreneurship, or success.
+---
 
-It asks a different question:
+## Money should circulate
 
-> What does money make possible?
+Money should encourage cooperation.
 
-Money can help build a company, support a family, finance an association, preserve a culture, create a service, repair an object, or give someone a second chance.
+It should reward creation.
 
-Its highest value lies not only in accumulation, but in use.
+It should facilitate exchange.
 
-## Our commitment
+It should help ideas become reality.
 
-We want to support tools, communities, and systems that:
+It should never become the ultimate purpose of human life.
 
-- make useful exchange easier;
-- respect human dignity;
-- reward real contribution;
-- encourage reuse and second lives;
-- improve transparency;
-- connect local identity with global accessibility;
-- make technology serve people.
+A healthy economy is not one where money sleeps.
 
-## Our conclusion
+It is one where value circulates.
 
-Technology is not the destination.
+---
 
-Money is not the destination.
+## Build before you speculate
 
-They are tools.
+Creating lasting value is more meaningful than chasing short-term gains.
 
-The human being, the use, the exchange, and the value created remain at the center.
+Repairing is more valuable than wasting.
+
+Teaching is more valuable than keeping knowledge for yourself.
+
+Sharing opportunities is more valuable than keeping them for a few.
+
+Real wealth grows when value is multiplied through people.
+
+---
+
+## An open philosophy
+
+Argent Zero belongs to no country.
+
+No company.
+
+No political movement.
+
+No religion.
+
+No blockchain.
+
+No currency.
+
+It is an invitation to rethink the relationship between people, value and money.
+
+Everyone is free to agree, disagree, improve or challenge these ideas.
+
+---
+
+## A beginning
+
+Argent Zero is not a conclusion.
+
+It is a starting point.
+
+Ideas become meaningful only when they are put into practice.
+
+Projects inspired by this philosophy may take different forms.
+
+Communities.
+
+Businesses.
+
+Associations.
+
+Educational initiatives.
+
+Digital currencies.
+
+Or something entirely different.
+
+What matters is not the tool.
+
+What matters is the purpose.
+
+---
+
+## Our belief
+
+Money should serve humanity.
+
+Humanity should never serve money.
+
+Ø

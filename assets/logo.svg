@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Argent Zero official logo</title>
+  <desc id="desc">A minimalist gold slashed circle representing a new starting point and the circulation of value.</desc>
+  <rect width="1000" height="1000" fill="#080808"/>
+  <circle cx="500" cy="500" r="270" fill="none" stroke="#D6AD53" stroke-width="72"/>
+  <line x1="280" y1="790" x2="740" y2="210" stroke="#D6AD53" stroke-width="72" stroke-linecap="square"/>
+</svg>

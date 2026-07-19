@@ -1,45 +1,91 @@
-# FAQ
+# Ø Frequently Asked Questions
 
-## Is Argent Zero against money?
+## What is Argent Zero?
 
-No. Argent Zero is not anti-money.
+Argent Zero is an open philosophy about the role of money in society.
 
-It supports money as a useful tool for exchange, investment, creation, and support.
+It is not a company, a cryptocurrency or a political movement.
 
-## Is Argent Zero against profit?
+It is a framework for thinking differently about value, exchange and contribution.
+
+## Why “Argent Zero”?
+
+The name symbolizes a return to the original purpose of money.
+
+Money should remain a tool, never the final objective.
+
+The symbol Ø represents a new starting point rather than an absence.
+
+## Are you against money?
 
 No.
 
-Profit can finance innovation, employment, development, independence, and social impact.
+Money is one of humanity's greatest inventions.
 
-## Is Argent Zero a political ideology?
+Argent Zero simply argues that money should serve people, not the other way around.
 
-No political affiliation is required.
+## Are you against capitalism?
 
-It is a practical philosophy centered on the role of money, value, work, exchange, and human dignity.
+No.
+
+Argent Zero is not an economic system.
+
+It does not propose replacing existing economies.
+
+It proposes a different way of measuring success and value within them.
 
 ## Is Argent Zero a cryptocurrency?
 
 No.
 
-Argent Zero is a philosophy.
+Argent Zero is an independent philosophy.
 
-Montpellier ECU (MTP) is its first practical digital-currency application.
+It can inspire many kinds of projects, including digital currencies, businesses, associations or educational initiatives.
 
-## Does Argent Zero promise financial returns?
+## What is the relationship with Montpellier ECU (MTP)?
 
-No.
+Montpellier ECU (MTP) is the first project inspired by Argent Zero.
 
-Neither Argent Zero nor this repository guarantees the future value of MTP or any financial asset.
+It is not Argent Zero itself.
 
-## What does “Zero” mean?
+It is its first practical implementation.
 
-Zero represents a reset.
+## Who owns Argent Zero?
 
-It means returning to the original purpose of money before accumulation becomes the final objective.
+No one owns the ideas themselves.
 
-## Can other projects adopt Argent Zero?
+Like any open philosophy, they are intended to be discussed, challenged and improved.
+
+## Can anyone use Argent Zero?
 
 Yes.
 
-Any project may be inspired by the philosophy, provided it does not misrepresent the original principles and respects the license.
+Individuals, communities, businesses, educators and developers are free to build projects inspired by these principles.
+
+## Why is there no political or religious affiliation?
+
+Because the questions raised by Argent Zero concern everyone.
+
+Its principles are intentionally independent from governments, religions and political ideologies.
+
+## Does Argent Zero reject profit?
+
+No.
+
+Profit can be a consequence of creating value.
+
+The philosophy simply encourages putting value creation before value extraction.
+
+## Why was Argent Zero created?
+
+Because money has gradually become an objective instead of remaining a tool.
+
+Argent Zero invites us to rethink that relationship.
+
+## What comes next?
+
+Ideas only become meaningful when they are put into practice.
+
+Argent Zero is a starting point.
+
+Montpellier ECU (MTP) is its first demonstration.
